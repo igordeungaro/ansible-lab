@@ -105,3 +105,12 @@ GNU General Public License v3.0 or later
 See [COPYING] to see the full text.
 
 [copying]: https://github.com/ansible/ansible/blob/devel/COPYING
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [ansible/ansible](https://github.com/ansible/ansible), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: GNU General Public License v3.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/ansible/ansible
